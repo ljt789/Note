@@ -1,0 +1,207 @@
+{
+  "main": {
+    "id": "59c61ccf754df50e",
+    "type": "split",
+    "children": [
+      {
+        "id": "f401125878a79d6d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4699ae0e5c9e2b69",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ros相关/map   odom  base_link之间关系.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "map   odom  base_link之间关系"
+            }
+          },
+          {
+            "id": "044d5ac7917b5776",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "网站搭建/技术路线.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "技术路线"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "194dffefe02668f3",
+    "type": "split",
+    "children": [
+      {
+        "id": "d6c6fb5dd0fcc57b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f0e52cde25564e24",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "7a47288b7097a497",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "3af3138de7ee4376",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "dd8083dda5e2dce4",
+    "type": "split",
+    "children": [
+      {
+        "id": "4bcab79d22bff281",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1bc6eb2bc75844b6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "ros相关/map   odom  base_link之间关系.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "map   odom  base_link之间关系 的反向链接列表"
+            }
+          },
+          {
+            "id": "d1c286b562f8300e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "ros相关/map   odom  base_link之间关系.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "map   odom  base_link之间关系 的出链列表"
+            }
+          },
+          {
+            "id": "22135f8c7c930835",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "214f1fd04464ff04",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "ros相关/map   odom  base_link之间关系.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "map   odom  base_link之间关系 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false
+    }
+  },
+  "active": "044d5ac7917b5776",
+  "lastOpenFiles": [
+    "Pasted image 20250728174443.png",
+    "ros相关/bt.md",
+    "网站搭建/技术路线.md",
+    "网站搭建",
+    "2025-07-18.md",
+    "ros相关/bt与行为树的关系.md",
+    "ros相关/map   odom  base_link之间关系.md",
+    "python/7.高级特性.md",
+    "python/目录.md",
+    "python/1.python基础.md",
+    "2025-07-20.md",
+    "Pasted image 20250720165146.png",
+    "Pasted image 20250718144648.png",
+    "Pasted image 20250718144606.png",
+    "python",
+    "2025-07-19.md",
+    "ros相关",
+    "欢迎.md"
+  ]
+}
